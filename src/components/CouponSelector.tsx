@@ -19,7 +19,7 @@ export const CouponSelector = () => {
       <div className="space-y-3 p-4">
         <div className="flex flex-col gap-2 sm:flex-row">
           <input
-            className="h-10 min-w-0 flex-1 rounded border border-(--color-border) px-3 text-sm outline-none placeholder:text-(--color-coupon-muted) focus:border-(--color-primary)"
+            className="p-2.5 min-w-0 flex-1 rounded border border-(--color-border) px-3 text-sm outline-none placeholder:text-(--color-coupon-muted) focus:border-(--color-primary)"
             placeholder="Enter coupon code"
           />
           <button className="h-10 rounded border border-(--color-border-soft-blue) px-4 text-sm font-semibold text-(--color-primary) transition hover:bg-(--color-surface-muted)">
