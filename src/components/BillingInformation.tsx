@@ -1,15 +1,33 @@
 import { CustomFields } from "./CustomField";
 
 const billingFields = [
-  { label: "Company Name", placeholder: "abhigyan" },
-  { label: "Email", placeholder: "abhigyan.pandey@getreelax.com" },
-  { label: "GST Number", placeholder: "GST Number", optional: true },
-  { label: "PAN Number", placeholder: "PAN Number", optional: true },
+  {
+    label: "Company Name",
+    placeholder: "Company Name",
+    value: "Reelax Media Pvt. Ltd.",
+  },
+  {
+    label: "Email",
+    placeholder: "Email",
+    value: "abhigyan.pandey@getreelax.com",
+  },
+  {
+    label: "GST Number",
+    placeholder: "GST Number",
+    value: "27AABCU9603R1ZX",
+    optional: true,
+  },
+  {
+    label: "PAN Number",
+    placeholder: "PAN Number",
+    value: "AABCU9603R",
+    optional: true,
+  },
   { label: "Premise/House no.", placeholder: "Premise/House no." },
   { label: "Street", placeholder: "Street" },
   { label: "State", placeholder: "Select state", type: "select" as const },
   { label: "City", placeholder: "Select city", type: "select" as const },
-  { label: "Country", placeholder: "India" },
+  { label: "Country", placeholder: "Country", value: "India" },
   { label: "Pin Code", placeholder: "Pincode" },
 ];
 
@@ -29,6 +47,7 @@ export const BillingInformation = () => {
             key={field.label}
             label={field.label}
             placeholder={field.placeholder}
+            value={field.value}
             optional={field.optional}
             type={field.type}
           />
