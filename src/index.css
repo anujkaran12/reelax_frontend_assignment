@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-page-bg: #f2f2f2;
+  --color-nav-bg: #f2f4fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-surface-blue: #eff6ff4d;
+  --color-primary: #1977f2;
+  --color-primary-hover: #1767dc;
+  --color-primary-soft: #4378ff0d;
+  --color-primary-border: #436fff4d;
+  --color-primary-ring: #6b91ff;
+  --color-primary-icon-bg: #e7eeff;
+  --color-primary-icon: #4a78e8;
+  --color-accent: #fbbf24;
+  --color-accent-hover: #f59e0b;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6b7280;
+  --color-text-heading-muted: #505050;
+  --color-text-label: #353535;
+  --color-text-icon: #2f3441;
+  --color-placeholder: #a1a1aa;
+  --color-placeholder-muted: #b0b5be;
+  --color-text-disabled: #9ca3af;
+  --color-border: #e5e7eb;
+  --color-border-soft-blue: #cfe0ff;
+  --color-border-plan: #4388ff4d;
+  --color-border-action: #3171ff33;
+  --color-coupon-muted: #8b93a1;
+
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+}
